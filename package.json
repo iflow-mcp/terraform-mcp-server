@@ -1,5 +1,5 @@
 {
-    "name": "terraform-mcp-server",
+    "name": "@iflow-mcp/terraform-mcp-server",
     "version": "0.13.0",
     "description": "MCP server for Terraform Registry operations",
     "license": "MIT",
